@@ -1,0 +1,17 @@
+# Python bytecode artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+ENV/
+.env
+
+# IDE configurations
+.vscode/
+.idea/
+.DS_Store
+
+# Dynamic Runtime Local Database Logs
+data/telemetry_history.csv
